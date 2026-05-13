@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --ink: #1c1917;
+  --muted: #78716c;
+  --line: #e7e5e4;
+  --line-strong: #a8a29e;
+  --accent: #0d9488;
+  --accent-soft: rgba(13, 148, 136, 0.12);
+  --error: #dc2626;
+  --error-soft: rgba(220, 38, 38, 0.14);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0c0a09;
+    --surface: #1c1917;
+    --ink: #fafaf9;
+    --muted: #a8a29e;
+    --line: #292524;
+    --line-strong: #57534e;
+    --accent: #2dd4bf;
+    --accent-soft: rgba(45, 212, 191, 0.15);
+    --error: #f87171;
+    --error-soft: rgba(248, 113, 113, 0.16);
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+}
+
+@keyframes win-backdrop-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes win-panel-in {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(0.625rem);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.75rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
